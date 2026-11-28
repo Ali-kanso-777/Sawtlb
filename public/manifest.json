@@ -1,0 +1,18 @@
+{
+  "id": "/",
+  "name": "SawtLB · Lebanese Music",
+  "short_name": "SawtLB",
+  "description": "Lebanese playlists in English, Arabic and French, with offline listening and Data Saver.",
+  "start_url": "/",
+  "scope": "/",
+  "display": "standalone",
+  "orientation": "portrait",
+  "background_color": "#0c0716",
+  "theme_color": "#0c0716",
+  "categories": ["music", "entertainment"],
+  "icons": [
+    { "src": "/icons/icon-192.png", "sizes": "192x192", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-512.png", "sizes": "512x512", "type": "image/png", "purpose": "any" },
+    { "src": "/icons/icon-maskable-512.png", "sizes": "512x512", "type": "image/png", "purpose": "maskable" }
+  ]
+}
